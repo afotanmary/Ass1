@@ -1,0 +1,12 @@
+ .Hero_Holder {
+     width: 100%;
+     height: 70vh;
+
+     /* background-color: blue; */
+     img {
+         width: 100%;
+         height: 100%;
+         object-fit: cover;
+         border-radius: 0%;
+     }
+ }

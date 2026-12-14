@@ -1,0 +1,158 @@
+.cat-container {
+    width: 100%;
+    height: 100%;
+    /* background-color: pink; */
+}
+
+.dropDown-header {
+    width: 100%;
+    height: 13%;
+    background-color: #fffefb;
+    display: flex;
+    justify-content: flex-start;
+
+    h3 {
+        font-size: 19px;
+        font-weight: 700;
+        color: #1F1D1B;
+        font-family: Assistant (woff2) sans-serif;
+        padding: 1rem;
+
+    }
+}
+
+.down-container {
+    width: 100%;
+    height: 80%;
+    /* background-color: #e61717; */
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.cat-side {
+    width: 17%;
+    height: 100%;
+    /* background-color: rgb(16, 13, 223); */
+    overflow-y: scroll;
+}
+
+.ProductCat {
+    width: 78%;
+    height: 100%;
+    /* background-color: rgb(216, 9, 112); */
+
+}
+
+.category {
+    width: 100%;
+    height: 20%;
+    /* background-color: rgb(20, 212, 203); */
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.cat-wrap {
+    width: 100%;
+    height: 100%;
+    /* background-color: #40c1c5; */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cat-header {
+    width: 100%;
+    height: 8%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+
+    h3 {
+        font-size: 20px;
+    }
+}
+
+.product-wrap {
+    width: 100%;
+    height: 90%;
+    /* background-color: rgb(112, 216, 193); */
+
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    gap: 1rem;
+    overflow-y: scroll;
+}
+
+.productCard {
+    width: 30%;
+    height: 55%;
+    /* background-color: rgb(20, 3, 11); */
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+
+    img {
+        width: 100%;
+        height: 70%;
+        /* background-color: blueviolet; */
+        object-fit: contain;
+    }
+}
+
+.proTitle {
+    width: 100%;
+    height: 15%;
+    /* background-color: greenyellow; */
+    font-size: 12.5px;
+    font-weight: 400;
+    color:
+        #1F1D1B;
+    font-family:
+        Assistant (woff2) sans-serif;
+}
+
+
+.proPrice {
+    width: 100%;
+    height: 10%;
+    /* background-color: rgb(77, 78, 75); */
+    font-size: 11.5px;
+    font-weight: 700;
+    color:
+        #1F1D1B;
+    font-family:
+        Assistant (woff2) sans-serif;
+}
+
+.Active {
+    background-color: red;
+    color: white;
+
+}
+
+.footer_wrapper {
+    width: 100%;
+    height: 9%;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    footer {
+        padding: 10px;
+        display: flex;
+        gap: 10px;
+
+    }
+
+
+}
+
+a {
+    color: red;
+    list-style-type: none;
+}

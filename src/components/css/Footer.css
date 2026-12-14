@@ -1,0 +1,203 @@
+.Footer_Holder {
+    width: 100%;
+    height: 100vh;
+    /* background-color: brown; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: solid rgb(201, 10, 10);
+    margin-top: 3rem;
+
+}
+
+.First_Footer {
+    width: 90%;
+    height: 50%;
+    /* background-color: rgb(165, 132, 42); */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Left_Footer {
+    width: 40%;
+    height: 100%;
+    /* background-color: #2aa53f; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Three_Holder {
+    width: 100%;
+    height: 100%;
+    /* background-color: #041053; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    p {
+        line-height: 1.5rem;
+        display: flex;
+        text-align: start;
+    }
+}
+
+.BOB_Holder {
+    width: 40%;
+    height: 30%;
+    /* background-color: #f15810; */
+    margin-right: 18.5rem;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.Tiktok_Logo {
+    width: 10%;
+    height: 15%;
+    /* background-color: #141312; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-right: 27.5rem;
+    border: 1px solid rgb(238, 236, 236);
+    cursor: pointer;
+}
+
+.Tiktok_Logo:hover {
+    transform: translateY(1px);
+    opacity: 0.85;
+    background-color: rgb(211, 3, 3);
+}
+
+.Right_Footer {
+    width: 40%;
+    height: 100%;
+    /* background-color: #012507; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Right_Container {
+    width: 100%;
+    height: 60%;
+    background-color: #f2f7fc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+
+    h3 {
+        margin-right: 15rem;
+    }
+
+    p {
+        margin-right: 3rem;
+    }
+}
+
+.Input_Holder {
+    width: 78%;
+    height: 25%;
+    background-color: #fbfbfc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    margin-right: 3rem;
+    margin-top: 10px;
+
+    input {
+        width: 100%;
+        background-color: transparent;
+        border: none;
+        outline: none;
+        margin-left: 20px;
+        font-size: 15px;
+    }
+}
+
+.Icon_Container {
+    width: 15%;
+    height: 90%;
+    background-color: #D81F29;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 6px;
+}
+
+.Second_Footer {
+    width: 90%;
+    height: 50%;
+    /* background-color: blue; */
+    border-top: 1px solid rgb(236, 226, 226);
+
+}
+
+.Upper_Footer {
+    width: 100%;
+    height: 60%;
+    /* background-color: rgb(255, 0, 85); */
+    display: flex;
+    flex-direction: row;
+    margin-top: 3rem;
+    gap: 7rem;
+}
+
+.Upper_Holder {
+    width: 25%;
+    height: 80%;
+    /* background-color: #012507; */
+
+    ul {
+        gap: 1rem;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        margin-top: 1.5rem;
+    }
+
+    h4 {
+        font-size: 13px;
+        font-family: sans-serif;
+
+
+    }
+
+    p {
+        font-size: 15px;
+        color: #121212A8;
+        font-family: sans-serif;
+        margin-top: 10px;
+    }
+
+}
+
+.Under_Footer {
+    width: 100%;
+    height: 25%;
+    /* background-color: #D81F29; */
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-top: 1px solid rgb(236, 226, 226);
+
+    p {
+        font-size: 13.5px;
+        color: #12121280;
+        font-family: sans-serif;
+    }
+}

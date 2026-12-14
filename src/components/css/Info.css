@@ -1,0 +1,35 @@
+.Card_Design {
+    width: 25%;
+    height: 65vh;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    gap: 1rem;
+}
+
+.Card_Holder {
+    width: 95%;
+    height: 70%;
+    background-color: rgb(25, 0, 255);
+}
+
+
+.Card_Description {
+    width: 95%;
+    height: 15%;
+    background-color: brown;
+}
+
+.Price_Tag {
+    width: 95%;
+    height: 10%;
+    background-color: #a59d2a;
+}
+
+.House_Address {
+    width: 95%;
+    height: 10%;
+    background-color: #a59d2a;
+}

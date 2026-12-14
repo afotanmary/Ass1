@@ -1,0 +1,133 @@
+ .Header_Holder {
+     width: 100%;
+     height: 15vh;
+     background-color: #fcfafa;
+     display: flex;
+     justify-content: center;
+ }
+
+
+ .Header_Nav {
+     width: 95%;
+     height: 100%;
+     /* background-color: #00ff73; */
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+
+ }
+
+ .First_Nav {
+     width: 90%;
+     height: 100%;
+     /* background-color: #f7570d; */
+     display: flex;
+     flex-direction: row;
+     justify-content: space-around;
+     align-items: center;
+
+ }
+
+ .Ham_Div {
+     width: 17%;
+     height: 100%;
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     gap: 3rem;
+     position: relative;
+
+     /* background-color: blue; */
+ }
+
+ .Show_Categories {
+     width: 350%;
+     height: 80vh;
+     background-color: white;
+     position: absolute;
+     margin-left: -5.9rem;
+     /* flex-direction: row; */
+ }
+
+
+
+
+ .Image_Container {
+     width: 70%;
+     height: 90%;
+     /* background-color: #4e1b04; */
+     margin-left: -15px;
+
+     img {
+         width: 100%;
+         height: 100%;
+         object-fit: contain;
+     }
+ }
+
+ .Search_Holder {
+     width: 55%;
+     height: 43%;
+     background-color: #fcf4f4f8;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     border-radius: 35px;
+
+     input {
+         width: 100%;
+         background-color: transparent;
+         border: none;
+         outline: none;
+         margin-left: 20px;
+     }
+ }
+
+ .Search_IconHolder {
+     width: 9%;
+     height: 100%;
+     background-color: #D81F28;
+     /* border-top-left-radius: 20px; */
+     border-top-right-radius: 25px;
+     border-bottom-right-radius: 25px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ .Second_Search {
+     width: 23%;
+     height: 40%;
+     background-color: #fcf4f4f8;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-around;
+     align-items: center;
+     border-radius: 35px;
+
+     p {
+         color: #121212B3;
+     }
+
+ }
+
+ .Img_Holder {
+     width: 12%;
+     height: 90%;
+     /* background-color: #121212BF; */
+
+     img {
+         width: 100%;
+         height: 100%;
+         object-fit: contain;
+     }
+ }
+
+ .Second_Nav {
+     width: 8%;
+     height: 100%;
+     /* background-color: #0b1b02; */
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+ }

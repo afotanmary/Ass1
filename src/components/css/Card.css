@@ -1,0 +1,42 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: none;
+
+  }
+
+
+
+  .Card_Design1 {
+      width: 20%;
+      height: 65vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+      border-radius: 4%;
+  }
+
+  .Card_Holder1 {
+      width: 95%;
+      height: 70%;
+
+      img {
+          width: 95%;
+          height: 90%;
+          object-fit: contain;
+      }
+  }
+
+
+
+  .Card_Description1 {
+      width: 95%;
+      height: 15%;
+  }
+
+  .Price_Tag1 {
+      width: 95%;
+      height: 10%;
+  }

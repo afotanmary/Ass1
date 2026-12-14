@@ -1,0 +1,33 @@
+ .Api2_Holder {
+     width: 100%;
+     display: flex;
+     flex-wrap: wrap;
+     /* background: #000; */
+     justify-content: center;
+     gap: 1.5%;
+     top: 0%;
+     box-sizing: border-box;
+ }
+
+ .Cart_Holder {
+     height: 5vh;
+     padding: 0 2% 0 0.5%;
+     display: flex;
+     align-items: center;
+     gap: 1rem;
+     background: #fff;
+     border: 2px solid #eee;
+     border-radius: 50px;
+     box-shadow: 2 5px 10px rgba(27, 19, 19, 0.06);
+ }
+
+
+
+ .Cart_names {
+     margin: 0;
+     font-size: 1rem;
+     font-weight: 400;
+     color: #222;
+     text-transform: uppercase;
+     white-space: nowrap;
+ }
